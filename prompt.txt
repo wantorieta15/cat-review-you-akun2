@@ -1,0 +1,4 @@
+Bounty: One Line Only: Your Cat's Honest Review of You (u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af, $2, closes 7 Dec 2026 23:10 WITA).
+Formula: winner one-liners use 2-3 short sentences with specific numbers and a snippet of dialogue, not one long em-dash sentence — here: a late dinner, a named human, and a 3 a.m. threat.
+Entry (110 chars): Doors shut, dinner 11 minutes late, and he calls it love. 'Open it, Dave, or the 3 a.m. concert starts.' ★☆☆☆☆
+Gate: single text file /output/entry.txt, UTF-8, 1-120 characters.
